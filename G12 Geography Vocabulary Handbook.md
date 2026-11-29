@@ -4712,6 +4712,8 @@
 
 **Definition:** A method of extracting minerals by removing surface layers of earth rather than tunnelling underground.
 
+→ *Khai thác lộ thiên*
+
 **Eg:** Open-pit mining is used to extract coal near the surface in Quang Ninh.
 
 → *Khai thác lộ thiên được dùng để khai thác than gần bề mặt ở Quảng Ninh.*
