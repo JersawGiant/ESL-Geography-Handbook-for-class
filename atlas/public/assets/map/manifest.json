@@ -1,0 +1,257 @@
+{
+  "projection": "EPSG:4326",
+  "boundarySource": {
+    "revision": "766b6bed79bba92a62e37c52f1f91e8294c7c467",
+    "url": "https://raw.githubusercontent.com/truongdinh018/GeoVN/766b6bed79bba92a62e37c52f1f91e8294c7c467/data/provinces.geojson",
+    "sha256": "560fcd939be81080699498eb494ecad5f55b44b44a8a3839936d93d8101df7e9"
+  },
+  "imageryCredit": "NASA Blue Marble Next Generation satellite mosaic via NASA GIBS",
+  "provinces": [
+    {
+      "code": "01",
+      "name": "Hà Nội"
+    },
+    {
+      "code": "04",
+      "name": "Cao Bằng"
+    },
+    {
+      "code": "08",
+      "name": "Tuyên Quang"
+    },
+    {
+      "code": "11",
+      "name": "Điện Biên"
+    },
+    {
+      "code": "12",
+      "name": "Lai Châu"
+    },
+    {
+      "code": "14",
+      "name": "Sơn La"
+    },
+    {
+      "code": "15",
+      "name": "Lào Cai"
+    },
+    {
+      "code": "19",
+      "name": "Thái Nguyên"
+    },
+    {
+      "code": "20",
+      "name": "Lạng Sơn"
+    },
+    {
+      "code": "22",
+      "name": "Quảng Ninh"
+    },
+    {
+      "code": "24",
+      "name": "Bắc Ninh"
+    },
+    {
+      "code": "25",
+      "name": "Phú Thọ"
+    },
+    {
+      "code": "31",
+      "name": "Hải Phòng"
+    },
+    {
+      "code": "33",
+      "name": "Hưng Yên"
+    },
+    {
+      "code": "37",
+      "name": "Ninh Bình"
+    },
+    {
+      "code": "38",
+      "name": "Thanh Hoá"
+    },
+    {
+      "code": "40",
+      "name": "Nghệ An"
+    },
+    {
+      "code": "42",
+      "name": "Hà Tĩnh"
+    },
+    {
+      "code": "44",
+      "name": "Quảng Trị"
+    },
+    {
+      "code": "46",
+      "name": "Huế"
+    },
+    {
+      "code": "48",
+      "name": "Đà Nẵng"
+    },
+    {
+      "code": "51",
+      "name": "Quảng Ngãi"
+    },
+    {
+      "code": "52",
+      "name": "Gia Lai"
+    },
+    {
+      "code": "56",
+      "name": "Khánh Hoà"
+    },
+    {
+      "code": "66",
+      "name": "Đắk Lắk"
+    },
+    {
+      "code": "68",
+      "name": "Lâm Đồng"
+    },
+    {
+      "code": "75",
+      "name": "Đồng Nai"
+    },
+    {
+      "code": "79",
+      "name": "Hồ Chí Minh"
+    },
+    {
+      "code": "80",
+      "name": "Tây Ninh"
+    },
+    {
+      "code": "82",
+      "name": "Đồng Tháp"
+    },
+    {
+      "code": "86",
+      "name": "Vĩnh Long"
+    },
+    {
+      "code": "91",
+      "name": "An Giang"
+    },
+    {
+      "code": "92",
+      "name": "Cần Thơ"
+    },
+    {
+      "code": "96",
+      "name": "Cà Mau"
+    }
+  ],
+  "frames": [
+    {
+      "id": "vietnam-mainland",
+      "label": "Vietnam mainland and nearshore islands",
+      "bbox": [
+        101.8,
+        7.9,
+        110.0,
+        23.6
+      ],
+      "viewBox": [
+        0,
+        0,
+        820,
+        1570
+      ],
+      "width": 820,
+      "height": 1570,
+      "svg": "vietnam-mainland.svg",
+      "image": "vietnam-mainland.webp",
+      "wmsUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=101.8,7.9,110.0,23.6&WIDTH=820&HEIGHT=1570&FORMAT=image%2Fjpeg",
+      "provinceCodes": [
+        "01",
+        "04",
+        "08",
+        "11",
+        "12",
+        "14",
+        "15",
+        "19",
+        "20",
+        "22",
+        "24",
+        "25",
+        "31",
+        "33",
+        "37",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48",
+        "51",
+        "52",
+        "56",
+        "66",
+        "68",
+        "75",
+        "79",
+        "80",
+        "82",
+        "86",
+        "91",
+        "92",
+        "96"
+      ],
+      "componentCount": 213
+    },
+    {
+      "id": "inset-hoang-sa",
+      "label": "Hoàng Sa",
+      "bbox": [
+        111.10773475,
+        15.62172215,
+        112.81366425,
+        17.19163885
+      ],
+      "viewBox": [
+        0,
+        0,
+        171,
+        157
+      ],
+      "width": 171,
+      "height": 157,
+      "svg": "inset-hoang-sa.svg",
+      "image": "inset-hoang-sa.webp",
+      "wmsUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=111.10773475,15.62172215,112.81366425,17.19163885&WIDTH=171&HEIGHT=157&FORMAT=image%2Fjpeg",
+      "provinceCodes": [
+        "48"
+      ],
+      "componentCount": 46
+    },
+    {
+      "id": "inset-truong-sa",
+      "label": "Trường Sa",
+      "bbox": [
+        109.05571315,
+        6.96628325,
+        118.24572585,
+        11.75191575
+      ],
+      "viewBox": [
+        0,
+        0,
+        919,
+        479
+      ],
+      "width": 919,
+      "height": 479,
+      "svg": "inset-truong-sa.svg",
+      "image": "inset-truong-sa.webp",
+      "wmsUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=BlueMarble_NextGeneration&STYLES=&SRS=EPSG%3A4326&BBOX=109.05571315,6.96628325,118.24572585,11.75191575&WIDTH=919&HEIGHT=479&FORMAT=image%2Fjpeg",
+      "provinceCodes": [
+        "56"
+      ],
+      "componentCount": 140
+    }
+  ]
+}

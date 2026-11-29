@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Challenge yourself · A9K56 Geography Vocabulary</title>
+    <meta
+      name="description"
+      content="Twenty questions on Grade 12 geography vocabulary, with an explanation after every answer."
+    />
+    <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/lexend-latin-300.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../src/styles/tokens.css" />
+    <link rel="stylesheet" href="../src/styles/base.css" />
+    <link rel="stylesheet" href="../src/styles/shell.css" />
+    <link rel="stylesheet" href="../src/styles/terrain.css" />
+    <link rel="stylesheet" href="../src/challenge/challenge.css" />
+  </head>
+  <body class="atlas-terrain">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="atlas-scene atlas-scene--quiet" aria-hidden="true">
+      <div class="atlas-scene__terrain"></div>
+      <canvas class="atlas-scene__water" data-water></canvas>
+      <div class="atlas-scene__grain"></div>
+    </div>
+    <div data-shell="header"></div>
+
+    <main id="main" class="shell practice" data-practice>
+      <section class="practice__intro" data-practice-intro>
+        <p class="label">Independent practice</p>
+        <h1 class="practice__title">Challenge yourself</h1>
+        <p class="practice__lede">
+          20 questions. Get an explanation after every answer.
+        </p>
+        <p class="practice__actions">
+          <button class="btn btn--primary" type="button" data-start>Start practice</button>
+        </p>
+        <p class="practice__note">No timer. Your place is kept if you leave and come back.</p>
+      </section>
+
+      <p class="visually-hidden" role="status" data-practice-announcement></p>
+
+      <section class="wayground" aria-labelledby="wayground-heading">
+        <h2 class="wayground__heading" id="wayground-heading">Wayground practice</h2>
+        <p class="wayground__empty" data-wayground-empty>
+          Additional practice links will appear here.
+        </p>
+        <ul class="wayground__list" data-wayground-list hidden></ul>
+      </section>
+    </main>
+
+    <div data-shell="footer"></div>
+    <script type="module" src="../src/challenge/main.ts"></script>
+  </body>
+</html>

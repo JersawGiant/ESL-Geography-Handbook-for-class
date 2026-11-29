@@ -1,0 +1,26 @@
+{
+  "name": "a9k56-geography-handbook",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A9K56 English-Vietnamese geography vocabulary handbook, Foreign Language Specialized School.",
+  "scripts": {
+    "import": "node scripts/import-handbook.mjs",
+    "prepare:map": "python scripts/prepare-map.py",
+    "prepare:fonts": "node scripts/prepare-fonts.mjs",
+    "validate:content": "node scripts/validate-content.mjs",
+    "typecheck": "tsc --noEmit",
+    "predev": "npm run import",
+    "dev": "vite",
+    "prebuild": "npm run import",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}

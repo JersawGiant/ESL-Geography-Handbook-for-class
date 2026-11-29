@@ -1,0 +1,61 @@
+﻿.atlas-terrain {
+  isolation: isolate;
+}
+
+.atlas-scene {
+  --terrain-strength: 1;
+  --terrain-opacity: calc(var(--terrain-strength) * var(--ground-alpha, 1));
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 66% 42%, #eee4d1 0%, #e3d6bf 49%, #cbb99b 100%);
+}
+
+.atlas-scene--quiet { --terrain-strength: .62; }
+
+.atlas-scene__terrain,
+.atlas-scene__water,
+.atlas-scene__grain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.atlas-scene__terrain {
+  background: url("/assets/map/terrain-ground.webp") 53% 48% / cover;
+  filter: grayscale(1) invert(1) brightness(1.13);
+  mix-blend-mode: multiply;
+  opacity: calc(var(--terrain-opacity) * .58);
+  transform: scale(1.04);
+}
+
+.atlas-scene__grain {
+  background: var(--grain);
+  mix-blend-mode: multiply;
+  opacity: .33;
+}
+
+.atlas-scene__water {
+  opacity: 0;
+  mix-blend-mode: multiply;
+}
+
+.atlas-scene__water.is-rendering { opacity: var(--terrain-opacity); }
+.atlas-scene:has(.atlas-scene__water.is-rendering) .atlas-scene__terrain { visibility: hidden; }
+
+.atlas-terrain.has-terrain-cursor { cursor: none; }
+
+.atlas-cursor {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 60;
+  width: 4px;
+  height: 4px;
+  margin: -2px 0 0 -2px;
+  border-radius: 50%;
+  background: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}

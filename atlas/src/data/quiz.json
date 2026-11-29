@@ -1,0 +1,165 @@
+{
+  "revision": 1,
+  "questions": [
+    {
+      "id": "q01",
+      "entryId": "l1-archipelago",
+      "question": "A map shows many small islands close together in the sea. What is this group called?",
+      "choices": ["Delta", "Tributary", "Archipelago", "Peninsula"],
+      "answer": 2,
+      "explanation": "An archipelago is a group of islands close together in the sea."
+    },
+    {
+      "id": "q02",
+      "entryId": "l7-census",
+      "question": "Which process officially counts the people living in a country and collects information about them?",
+      "choices": ["Census", "Population density", "Urbanization", "Migration"],
+      "answer": 0,
+      "explanation": "A census is an official count of a country's people and also collects information about them."
+    },
+    {
+      "id": "q03",
+      "entryId": "l12-crop-rotation",
+      "question": "A farmer grows rice in one season and beans in the next on the same land. What is this planned practice called?",
+      "choices": ["Aquaculture", "Monoculture", "Deforestation", "Crop rotation"],
+      "answer": 3,
+      "explanation": "Crop rotation means growing different crops on the same land in a planned order from season to season."
+    },
+    {
+      "id": "q04",
+      "entryId": "l24-terraced-field",
+      "question": "A farmer grows rice on flat steps cut into a steep hillside. What is this kind of field called?",
+      "choices": ["Floodplain", "Terraced field", "Plateau", "River delta"],
+      "answer": 1,
+      "explanation": "A terraced field has flat steps cut into a hillside so crops can grow on steep land."
+    },
+    {
+      "id": "q05",
+      "entryId": "l2-tributary",
+      "question": "The Da River flows into the Red River. What is the Da River in relation to the Red River?",
+      "choices": ["A distributary", "A tributary", "A canal", "An estuary"],
+      "answer": 1,
+      "explanation": "A tributary is a smaller river that flows into a larger river. The Da River is a tributary of the Red River."
+    },
+    {
+      "id": "q06",
+      "entryId": "l7-population-density",
+      "question": "Which measure gives the average number of people living in each square kilometre of an area?",
+      "choices": ["Total population", "Birth rate", "Urbanization", "Population density"],
+      "answer": 3,
+      "explanation": "Population density is the average number of people living in each square kilometre."
+    },
+    {
+      "id": "q07",
+      "entryId": "l13-aquaculture",
+      "question": "Fish and shrimp are raised in ponds and cages as a managed farm activity. What is this activity called?",
+      "choices": ["Aquaculture", "Crop rotation", "Deforestation", "Fishing"],
+      "answer": 0,
+      "explanation": "Aquaculture is the farming of fish, shrimp and other water animals or plants."
+    },
+    {
+      "id": "q08",
+      "entryId": "l25-dyke",
+      "question": "Which structure is a long wall beside a river or the sea that helps stop floodwater from covering nearby land?",
+      "choices": ["Terraced field", "Drip irrigation", "Dyke", "Coral reef"],
+      "answer": 2,
+      "explanation": "A dyke is a long wall of earth or stone built beside a river or the sea to stop flooding."
+    },
+    {
+      "id": "q09",
+      "entryId": "l2-windward",
+      "question": "A mountain slope faces the direction from which the wind blows. It is the ___ slope.",
+      "choices": ["Leeward", "Downwind", "Sheltered", "Windward"],
+      "answer": 3,
+      "explanation": "The windward slope faces the direction from which the wind blows."
+    },
+    {
+      "id": "q10",
+      "entryId": "l8-underemployment",
+      "question": "Lan has a job but can find only a few hours of work each week, though she wants more. Which situation describes this?",
+      "choices": ["Unemployment", "Seasonal migration", "Underemployment", "Full employment"],
+      "answer": 2,
+      "explanation": "Underemployment includes working fewer hours than a person would like. Unemployment means being able and willing to work but unable to find a job."
+    },
+    {
+      "id": "q11",
+      "entryId": "l18-customs",
+      "question": "At a national border, which government office checks goods leaving the country and may collect taxes on them?",
+      "choices": ["A post office", "Customs", "A census office", "A court"],
+      "answer": 1,
+      "explanation": "Customs checks goods entering or leaving a country at its borders and collects taxes on them."
+    },
+    {
+      "id": "q12",
+      "entryId": "l28-drip-irrigation",
+      "question": "Which water-saving method sends water slowly through small pipes directly to crop roots?",
+      "choices": ["Drip irrigation", "Flood irrigation", "Sprinkler irrigation", "Canal irrigation"],
+      "answer": 0,
+      "explanation": "Drip irrigation lets water fall slowly and directly onto crop roots through small pipes."
+    },
+    {
+      "id": "q13",
+      "entryId": "l3-rain-shadow",
+      "question": "A valley lies on the side of a mountain away from the wind and receives little rain. What is this dry area called?",
+      "choices": ["Rain shadow", "Windward slope", "Floodplain", "Plateau"],
+      "answer": 0,
+      "explanation": "A rain shadow is a dry area on the side of a mountain away from the wind, where little rain falls."
+    },
+    {
+      "id": "q14",
+      "entryId": "l9-commuter",
+      "question": "Minh travels regularly from home to his workplace and back again. What is Minh called?",
+      "choices": ["A migrant", "A commuter", "A tourist", "A courier"],
+      "answer": 1,
+      "explanation": "A commuter travels regularly between home and a place of work or study."
+    },
+    {
+      "id": "q15",
+      "entryId": "l21-multimodal-transport",
+      "question": "A container travels by truck, then by barge and ship under one plan. Which term describes this movement?",
+      "choices": ["Road haulage", "Inland waterway transport", "Multimodal transport", "Air freight"],
+      "answer": 2,
+      "explanation": "Multimodal transport moves goods using two or more kinds of transport under one plan."
+    },
+    {
+      "id": "q16",
+      "entryId": "l31-saltwater-intrusion",
+      "question": "Sea water moves into a river and makes its fresh water salty. Which process is occurring?",
+      "choices": ["Desalination", "Erosion", "Irrigation", "Saltwater intrusion"],
+      "answer": 3,
+      "explanation": "Saltwater intrusion is the movement of sea water into rivers, canals or underground water, making fresh water salty."
+    },
+    {
+      "id": "q17",
+      "entryId": "l5-conservation",
+      "question": "A village limits tree cutting to protect its forest and natural resources from damage. What is this effort called?",
+      "choices": ["Exploitation", "Urbanization", "Deforestation", "Conservation"],
+      "answer": 3,
+      "explanation": "Conservation protects nature and natural resources so they are not damaged or wasted."
+    },
+    {
+      "id": "q18",
+      "entryId": "l9-urban-sprawl",
+      "question": "A city spreads without control into the countryside around it. What is this pattern called?",
+      "choices": ["Urban sprawl", "Population density", "Commuter travel", "Census taking"],
+      "answer": 0,
+      "explanation": "Urban sprawl is the uncontrolled spread of a city into the surrounding countryside."
+    },
+    {
+      "id": "q19",
+      "entryId": "l22-trade-surplus",
+      "question": "A country exports goods worth $80 billion and imports goods worth $65 billion in the same period. What describes its trade balance?",
+      "choices": ["Trade deficit", "Balanced trade", "Trade surplus", "Exchange rate"],
+      "answer": 2,
+      "explanation": "A trade surplus occurs when a country sells more to other countries than it buys from them."
+    },
+    {
+      "id": "q20",
+      "entryId": "l33-coral-reef",
+      "question": "Which marine feature is a shallow-sea ridge formed from coral skeletons and home to many sea creatures?",
+      "choices": ["Continental shelf", "Coral reef", "Ocean trench", "Estuary"],
+      "answer": 1,
+      "explanation": "A coral reef is a ridge in shallow sea formed from coral skeletons and provides a home for many sea creatures."
+    }
+  ]
+}

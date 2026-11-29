@@ -1,0 +1,69 @@
+﻿<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Handbook · A9K56 Geography Vocabulary</title>
+    <meta
+      name="description"
+      content="Search 558 Grade 12 geography terms, browse 23 lessons, and switch any entry into a flashcard."
+    />
+    <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/lexend-latin-300.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../src/styles/tokens.css" />
+    <link rel="stylesheet" href="../src/styles/base.css" />
+    <link rel="stylesheet" href="../src/styles/shell.css" />
+    <link rel="stylesheet" href="../src/styles/terrain.css" />
+    <link rel="stylesheet" href="../src/handbook/handbook.css" />
+  </head>
+  <body class="atlas-terrain">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="atlas-scene atlas-scene--quiet" aria-hidden="true">
+      <div class="atlas-scene__terrain"></div>
+      <canvas class="atlas-scene__water" data-water></canvas>
+      <div class="atlas-scene__grain"></div>
+    </div>
+    <div data-shell="header"></div>
+
+    <main id="main" tabindex="-1" class="shell reader" data-reader>
+      <div class="reader__bar">
+        <form class="search" role="search" data-search-form>
+          <label class="search__label" for="search-input">Search the handbook</label>
+          <input
+            class="search__input"
+            id="search-input"
+            type="search"
+            name="q"
+            placeholder="Try “hai quan”"
+            autocomplete="off"
+            data-search-input
+          />
+        </form>
+
+        <fieldset class="viewswitch" data-viewswitch>
+          <legend class="visually-hidden">Reading view</legend>
+          <input type="radio" name="view" id="view-book" value="book" checked data-view-radio="book" />
+          <label for="view-book" data-view-label="book">Book</label>
+          <input type="radio" name="view" id="view-cards" value="cards" data-view-radio="cards" />
+          <label for="view-cards" data-view-label="cards">Flashcards</label>
+          <span class="viewswitch__thumb" aria-hidden="true" data-viewswitch-thumb></span>
+        </fieldset>
+      </div>
+
+      <div class="reader__body">
+        <nav class="lesson-index" aria-label="Lessons" data-lesson-index>
+          <p class="lesson-index__head label">Lessons</p>
+          <ol class="lesson-index__list"></ol>
+        </nav>
+        <div class="reader__stage"></div>
+      </div>
+      <p class="visually-hidden" role="status" data-reader-status></p>
+      <noscript><p>Enable JavaScript to open the handbook.</p></noscript>
+    </main>
+
+    <div data-shell="footer"></div>
+    <script type="module" src="../src/handbook/main.ts"></script>
+  </body>
+</html>

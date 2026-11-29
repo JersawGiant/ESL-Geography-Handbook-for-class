@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy · A9K56 Geography Vocabulary</title>
+    <meta
+      name="description"
+      content="How the A9K56 geography atlas handles data: no cookies, no analytics, and a reading position that stays on your own device."
+    />
+    <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/bricolage-grotesque-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../assets/fonts/lexend-latin-300.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../src/styles/tokens.css" />
+    <link rel="stylesheet" href="../src/styles/base.css" />
+    <link rel="stylesheet" href="../src/styles/shell.css" />
+    <link rel="stylesheet" href="../src/styles/terrain.css" />
+    <link rel="stylesheet" href="../src/privacy/privacy.css" />
+  </head>
+  <body class="atlas-terrain">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="atlas-scene atlas-scene--quiet" aria-hidden="true">
+      <div class="atlas-scene__terrain"></div>
+      <canvas class="atlas-scene__water" data-water></canvas>
+      <div class="atlas-scene__grain"></div>
+    </div>
+    <div data-shell="header"></div>
+
+    <main id="main" tabindex="-1" class="shell legal">
+      <nav class="legal__crumbs" aria-label="Breadcrumb">
+        <a href="../">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Privacy</span>
+      </nav>
+
+      <article class="legal__doc">
+        <p class="label">Legal</p>
+        <h1 class="legal__title">Privacy</h1>
+        <p class="legal__lede">
+          This atlas is a static site. It sets no cookies, runs no analytics, and has no account
+          or server to send your reading to. The only thing it keeps is where you stopped, and that
+          stays in your own browser.
+        </p>
+
+        <section class="legal__section" aria-labelledby="privacy-stored">
+          <h2 id="privacy-stored">What is stored on your device</h2>
+          <p>
+            The handbook saves your last lesson, entry and reading view in <code>localStorage</code>
+            so the reader reopens where you left it. Practice saves the attempt in progress in
+            <code>sessionStorage</code>, which clears when the tab closes. Neither value leaves the
+            device, and neither is sent to a server.
+          </p>
+        </section>
+
+        <section class="legal__section" aria-labelledby="privacy-cookies">
+          <h2 id="privacy-cookies">Cookies and tracking</h2>
+          <p>
+            No cookies are set, and there is no advertising, profiling or third-party analytics of
+            any kind. Nothing on this site is shared with an ad network or a data broker.
+          </p>
+        </section>
+
+        <section class="legal__section" aria-labelledby="privacy-assets">
+          <h2 id="privacy-assets">Fonts, images and other assets</h2>
+          <p>
+            Fonts, photographs, map tiles and the class artwork are all served from this site. The
+            page makes no request to a font CDN, an image host or a map service, so a visit does not
+            hand your IP address to anyone else.
+          </p>
+        </section>
+
+        <section class="legal__section" aria-labelledby="privacy-links">
+          <h2 id="privacy-links">Links to other sites</h2>
+          <p>
+            The footer links to GitHub, Facebook and the license text, and the home page credits
+            external data and imagery sources. Those sites have their own privacy policies, which
+            apply once you follow a link and leave this one.
+          </p>
+        </section>
+
+        <section class="legal__section" aria-labelledby="privacy-rights">
+          <h2 id="privacy-rights">Your data and your choices</h2>
+          <p>
+            Because nothing is stored on a server, there is nothing to export or delete on our side.
+            To remove everything this site has saved, clear site data for the address in your browser
+            settings, or close the tab to drop the practice attempt.
+          </p>
+        </section>
+
+        <section class="legal__section" aria-labelledby="privacy-contact">
+          <h2 id="privacy-contact">Contact</h2>
+          <p>
+            Questions about this policy, or about the atlas itself, go to
+            <a href="mailto:tranhoanglethanh@gmail.com">tranhoanglethanh@gmail.com</a>. A message is
+            used only to reply.
+          </p>
+        </section>
+
+        <p class="legal__updated">Last updated 29 November 2026.</p>
+      </article>
+    </main>
+
+    <div data-shell="footer"></div>
+    <script type="module" src="../src/privacy/main.ts"></script>
+  </body>
+</html>

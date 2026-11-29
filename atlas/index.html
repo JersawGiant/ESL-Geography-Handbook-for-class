@@ -1,0 +1,162 @@
+﻿<!doctype html>
+<html lang="en" data-root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ded2bc" />
+    <title>Việt Nam · A9K56 Geography Atlas</title>
+    <meta name="description" content="Explore Vietnam through five chapters from Grade 12 geography, then study with the A9K56 bilingual handbook and quiz." />
+    <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./assets/fonts/bricolage-grotesque-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/shell.css" />
+    <link rel="stylesheet" href="./src/styles/terrain.css" />
+    <link rel="stylesheet" href="./src/styles/cover.css" />
+  </head>
+  <body class="atlas-home atlas-terrain has-cover">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="atlas-scene" aria-hidden="true">
+      <div class="atlas-scene__terrain"></div>
+      <canvas class="atlas-scene__water" data-water></canvas>
+      <div class="atlas-scene__grain"></div>
+      <div class="atlas-map" data-map id="vietnam-map">
+        <div class="atlas-map__plate" data-map-plate>
+          <div class="atlas-map__main" data-map-frame="vietnam-mainland">
+            <img src="./assets/map/vietnam-mainland.svg" alt="" width="820" height="1570" fetchpriority="high" />
+          </div>
+          <div class="atlas-map__insets">
+            <figure>
+              <div data-map-frame="inset-hoang-sa">
+                <img src="./assets/map/inset-hoang-sa.svg" alt="" width="171" height="157" />
+              </div>
+              <figcaption lang="vi">Paracel Islands</figcaption>
+            </figure>
+            <figure>
+              <div data-map-frame="inset-truong-sa">
+                <img src="./assets/map/inset-truong-sa.svg" alt="" width="919" height="479" />
+              </div>
+              <figcaption lang="vi">Spratly Islands</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-shell="header"></div>
+
+    <main id="main" tabindex="-1">
+      <section class="atlas-cover atlas-width" data-atlas-cover aria-labelledby="cover-title">
+        <div class="atlas-cover__copy">
+          <h1 id="cover-title" lang="vi">Việt<br />Nam<span>.</span></h1>
+          <p class="atlas-cover__lede">A Grade <strong>12</strong> field guide to the monsoons, mountain ranges, river deltas and cities of Vietnam.</p>
+          <ul class="atlas-cover__figures" aria-label="Inside the atlas">
+            <li><strong>5</strong><span>chapters</span></li>
+            <li><strong>23</strong><span>lessons</span></li>
+            <li><strong>558</strong><span>terms with IPA</span></li>
+            <li><strong>20</strong><span>practice questions</span></li>
+          </ul>
+        </div>
+        <div class="atlas-cover__rail">
+          <a class="atlas-link" href="#land"><span class="atlas-arrow atlas-arrow--down" aria-hidden="true"></span> Explore the atlas</a>
+          <div class="atlas-map-control">
+            <button class="atlas-link" type="button" data-map-toggle aria-controls="vietnam-map" aria-describedby="map-description" aria-pressed="false" hidden><span class="atlas-orbit" aria-hidden="true"></span> Satellite view</button>
+            <p class="visually-hidden" id="map-description">Map of mainland Vietnam, nearshore islands, Hoàng Sa and Trường Sa insets.</p>
+            <span class="visually-hidden" data-map-hint role="status"></span>
+          </div>
+        </div>
+      </section>
+
+      <nav class="atlas-index atlas-width" aria-label="Atlas chapters">
+        <a href="#land"><span><strong>01</strong></span> Physical geography</a>
+        <a href="#people"><span><strong>02</strong></span> Population</a>
+        <a href="#work"><span><strong>03</strong></span> Economic sectors</a>
+        <a href="#regions"><span><strong>04</strong></span> Regions &amp; seas</a>
+        <a href="#local"><span><strong>05</strong></span> Local geography</a>
+      </nav>
+
+      <section class="atlas-chapter atlas-chapter--wide atlas-width" id="land" aria-labelledby="land-title">
+        <div class="atlas-chapter__copy">
+
+          <h2 id="land-title">A country shaped by rain.</h2>
+          <p>Along a coastline of about <strong>3,260 kilometres</strong>, Vietnam runs from the tropical south to the subtropical mountains of the north. Summer rain brings roughly <strong>1,500 to 2,000 millimetres</strong> a year and keeps humidity above <strong>80%</strong>, feeding rivers that carry sediment to the deltas. Upstream, forests cover about <strong>42%</strong> of the land and hold soil and water in place.</p>
+        </div>
+        <figure class="atlas-figure">
+          <div class="atlas-figure__window">
+            <img data-drift src="./assets/journal/terraces.webp" alt="Curving rice terraces cut into green hillsides" loading="lazy" decoding="async" />
+          </div>
+          <figcaption>Mù Cang Chải rice terraces</figcaption>
+        </figure>
+      </section>
+
+      <section class="atlas-chapter atlas-chapter--split atlas-width" id="people" aria-labelledby="people-title">
+        <div class="atlas-chapter__copy">
+
+          <h2 id="people-title">Where people gather.</h2>
+          <p>Vietnam is divided into <strong>34 provincial-level units</strong> — <strong>28 provinces</strong> and <strong>six cities</strong> under central government — and is home to <strong>54 ethnic groups</strong>, with the Kinh the large majority. The Red River and Mekong deltas are densely settled, while many mountain districts are sparsely populated. As cities such as Hồ Chí Minh City, the largest metropolis, grow, people move in for work, adding pressure on housing, transport and public services.</p>
+        </div>
+        <figure class="atlas-figure">
+          <div class="atlas-figure__window">
+            <img data-drift src="./assets/journal/hanoi.webp" alt="Motorcycles and vendors on a busy street in Hanoi’s Old Quarter" loading="lazy" decoding="async" />
+          </div>
+          <figcaption>Hanoi Old Quarter</figcaption>
+        </figure>
+      </section>
+
+      <section class="atlas-chapter atlas-chapter--split atlas-chapter--reverse atlas-width" id="work" aria-labelledby="work-title">
+        <div class="atlas-chapter__copy">
+
+          <h2 id="work-title">From fields to freight.</h2>
+          <p>Agriculture, forestry and aquaculture still shape how land and water are used, from rice paddies to poultry flocks that topped <strong>500 million</strong> birds by <strong>2021</strong>. Manufacturing clusters in industrial parks, while roads and ports connect producers to markets. Trade, transport and tourism are part of a growing service sector; international arrivals exceeded <strong>18 million</strong> in <strong>2019</strong>.</p>
+        </div>
+        <figure class="atlas-figure">
+          <div class="atlas-figure__window">
+            <img data-drift src="./assets/journal/port.webp" alt="Rows of shipping containers beside the Saigon River" loading="lazy" decoding="async" />
+          </div>
+          <figcaption>Bình Quới peninsula, Ho Chi Minh City</figcaption>
+        </figure>
+      </section>
+
+      <section class="atlas-chapter atlas-chapter--wide atlas-chapter--sea atlas-width" id="regions" aria-labelledby="regions-title">
+        <div class="atlas-chapter__copy">
+
+          <h2 id="regions-title">Highlands, deltas, open sea.</h2>
+          <p>Vietnam divides into <strong>three natural regions</strong>, each with its own relief, climate and resources. In the northern mountains, a subtropical belt runs from about <strong>600 to 2,600 metres</strong>, and steep rivers supply hydropower. Basalt soils support coffee in the Central Highlands. Farther south, the industrial belt around Hồ Chí Minh City gives way to the Mekong Delta, where saltwater shapes what farmers can grow, and fishing, shipping and tourism share the East Sea with coral reefs.</p>
+        </div>
+        <figure class="atlas-figure">
+          <div class="atlas-figure__window">
+            <img data-drift src="./assets/journal/halong.webp" alt="Limestone islands rising above the waters and boats of Hạ Long Bay" loading="lazy" decoding="async" />
+          </div>
+          <figcaption>Ha Long Bay, Quảng Ninh</figcaption>
+        </figure>
+      </section>
+
+      <section class="atlas-chapter atlas-chapter--split atlas-width" id="local" aria-labelledby="local-title">
+        <div class="atlas-chapter__copy">
+
+          <h2 id="local-title">Start where you live.</h2>
+          <p>At Cái Răng, near Cần Thơ, boats bring produce to market on the river. What shapes a market or a street near you? Trace its routes on a map, then use a local report or your own observations to explain why it grew there.</p>
+        </div>
+        <figure class="atlas-figure">
+          <div class="atlas-figure__window">
+            <img data-drift src="./assets/journal/cantho.webp" alt="Trading boats on the river at the Cái Răng floating market" loading="lazy" decoding="async" />
+          </div>
+          <figcaption>Cái Răng floating market, Cần Thơ</figcaption>
+        </figure>
+      </section>
+
+      <section class="atlas-finish atlas-width" aria-labelledby="finish-title">
+        <h2 id="finish-title">Take the atlas<br />into class.</h2>
+        <div class="atlas-finish__routes">
+          <a href="./handbook/"><strong>Open the Handbook</strong><span lang="en"><strong>23</strong> lessons · English–Vietnamese vocabulary</span><b class="atlas-arrow atlas-arrow--rise" aria-hidden="true"></b></a>
+          <a href="./challenge/"><strong>Challenge yourself</strong><span lang="en"><strong>20</strong> questions with explanations</span><b class="atlas-arrow atlas-arrow--rise" aria-hidden="true"></b></a>
+        </div>
+        <p class="atlas-finish__source">Chapter order from <a href="https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4492904859.4492904859" lang="vi">Địa lí 12</a>, Vietnam Education Publishing House.</p>
+        <p class="atlas-finish__source atlas-finish__credits">Terrain tiles by Mapzen. SRTM and GMTED2010 elevation courtesy of the U.S. Geological Survey. ETOPO1 by NOAA. Photography from Pexels.</p>
+      </section>
+    </main>
+
+    <div data-shell="footer"></div>
+    <script type="module" src="./src/home/main.ts"></script>
+  </body>
+</html>

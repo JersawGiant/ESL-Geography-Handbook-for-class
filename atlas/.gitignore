@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# Prepared, reproducible artefacts are committed; only caches are ignored.
+.scratch/
+playwright-report/
+test-results/

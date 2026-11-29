@@ -1,0 +1,163 @@
+[
+  {
+    "number": 1,
+    "titleEn": "Geographical location and territorial extent",
+    "titleVi": "Vị trí địa lí và phạm vi lãnh thổ",
+    "starred": false,
+    "entryCount": 19
+  },
+  {
+    "number": 2,
+    "titleEn": "Humid tropical monsoon nature",
+    "titleVi": "Thiên nhiên nhiệt đới ẩm gió mùa",
+    "starred": true,
+    "entryCount": 33
+  },
+  {
+    "number": 3,
+    "titleEn": "Diversity of nature",
+    "titleVi": "Sự phân hoá đa dạng của thiên nhiên",
+    "starred": true,
+    "entryCount": 34
+  },
+  {
+    "number": 5,
+    "titleEn": "Natural resources and environmental protection",
+    "titleVi": "Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
+    "starred": false,
+    "entryCount": 19
+  },
+  {
+    "number": 7,
+    "titleEn": "Vietnam's population",
+    "titleVi": "Dân số Việt Nam",
+    "starred": false,
+    "entryCount": 19
+  },
+  {
+    "number": 8,
+    "titleEn": "Labour and employment",
+    "titleVi": "Lao động và việc làm",
+    "starred": false,
+    "entryCount": 19
+  },
+  {
+    "number": 9,
+    "titleEn": "Urbanisation",
+    "titleVi": "Đô thị hoá",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 11,
+    "titleEn": "Economic restructuring",
+    "titleVi": "Chuyển dịch cơ cấu kinh tế",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 12,
+    "titleEn": "Agricultural development",
+    "titleVi": "Vấn đề phát triển ngành nông nghiệp",
+    "starred": true,
+    "entryCount": 34
+  },
+  {
+    "number": 13,
+    "titleEn": "Forestry and fisheries",
+    "titleVi": "Vấn đề phát triển ngành lâm nghiệp và thuỷ sản",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 14,
+    "titleEn": "Agricultural territorial organisation",
+    "titleVi": "Tổ chức lãnh thổ nông nghiệp",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 16,
+    "titleEn": "Industrial restructuring",
+    "titleVi": "Chuyển dịch cơ cấu ngành công nghiệp",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 17,
+    "titleEn": "Selected industries",
+    "titleVi": "Một số ngành công nghiệp",
+    "starred": true,
+    "entryCount": 35
+  },
+  {
+    "number": 18,
+    "titleEn": "Industrial territorial organisation",
+    "titleVi": "Một số hình thức tổ chức lãnh thổ công nghiệp",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 20,
+    "titleEn": "Services: roles and influencing factors",
+    "titleVi": "Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 21,
+    "titleEn": "Transport, post and telecommunications",
+    "titleVi": "Giao thông vận tải và bưu chính viễn thông",
+    "starred": true,
+    "entryCount": 33
+  },
+  {
+    "number": 22,
+    "titleEn": "Trade and tourism",
+    "titleVi": "Thương mại và du lịch",
+    "starred": true,
+    "entryCount": 33
+  },
+  {
+    "number": 24,
+    "titleEn": "Northern Midlands and Mountains",
+    "titleVi": "Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 25,
+    "titleEn": "Red River Delta",
+    "titleVi": "Phát triển kinh tế - xã hội ở Đồng bằng sông Hồng",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 28,
+    "titleEn": "South Central Coast and Central Highlands",
+    "titleVi": "Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên",
+    "starred": true,
+    "entryCount": 35
+  },
+  {
+    "number": 29,
+    "titleEn": "Defence and security in the South Central Coast and Central Highlands (practice)",
+    "titleVi": "Thực hành: Phân tích ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Duyên hải Nam Trung Bộ và Tây Nguyên",
+    "starred": true,
+    "entryCount": 23
+  },
+  {
+    "number": 31,
+    "titleEn": "Mekong Delta",
+    "titleVi": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
+    "starred": false,
+    "entryCount": 20
+  },
+  {
+    "number": 33,
+    "titleEn": "The East Sea and its islands",
+    "titleVi": "Phát triển kinh tế và đảm bảo quốc phòng, an ninh ở Biển Đông và các đảo, quần đảo",
+    "starred": false,
+    "entryCount": 22
+  }
+]
