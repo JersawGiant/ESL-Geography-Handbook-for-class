@@ -4718,6 +4718,96 @@
 
 → *Lưu vực sông Hồng có tiềm năng thuỷ điện lớn nhất cả nước.*
 
+✱ **Investment capital**   /ɪnˈvest.mənt ˌkæp.ɪ.təl/   *(noun)*
+
+**Definition:** Money used to establish, develop or expand businesses and production activities.
+
+→ *Vốn đầu tư*
+
+**Eg:** Bac Trung Bo is increasing investment capital for agriculture, forestry and fisheries.
+
+→ *Bắc Trung Bộ đang tăng cường vốn đầu tư cho nông nghiệp, lâm nghiệp và thuỷ sản.*
+
+✱ **Cave system**   /ˈkeɪv ˌsɪs.təm/   *(noun)*
+
+**Definition:** A connected network of caves and underground passages formed in rock, often by water erosion.
+
+→ *Hệ thống hang động*
+
+**Eg:** Phong Nha - Ke Bang is known across the world for its vast cave system.
+
+→ *Phong Nha - Kẻ Bàng nổi tiếng thế giới với hệ thống hang động rộng lớn.*
+
+✱ **Transport artery**   /ˈtræn.spɔːt ˈɑː.tər.i/   *(noun)*
+
+**Definition:** A major route that carries a large volume of traffic and connects important places, much like an artery carries blood through the body.
+
+→ *Trục giao thông huyết mạch*
+
+**Eg:** Bac Trung Bo lies on a transport artery that links the north and south of Vietnam.
+
+→ *Bắc Trung Bộ nằm trên trục giao thông huyết mạch nối liền miền Bắc và miền Nam Việt Nam.*
+
+✱ **River network**   /ˈrɪv.ə ˌnet.wɜːk/   *(noun)*
+
+**Definition:** The system of rivers and their tributaries spread across an area, often used for irrigation, transport and fishing.
+
+→ *Mạng lưới sông ngòi*
+
+**Eg:** The dense river network of Bac Trung Bo supports irrigation, transport and tourism.
+
+→ *Mạng lưới sông ngòi dày đặc của Bắc Trung Bộ phục vụ thuỷ lợi, giao thông và du lịch.*
+
+✱ **Technological progress**   /ˌtek.nəˈlɒdʒ.ɪ.kəl ˈprəʊ.ɡres/   *(noun)*
+
+**Definition:** Ongoing advances in science and technology that improve how goods are produced.
+
+→ *Tiến bộ khoa học công nghệ*
+
+**Eg:** Technological progress has brought many changes to farming, forestry and aquaculture in the region.
+
+→ *Tiến bộ khoa học công nghệ đã tạo ra nhiều đổi mới trong nông nghiệp, lâm nghiệp và thuỷ sản của vùng.*
+
+✱ **Hilly terrain**   /ˈhɪl.i təˈreɪn/   *(noun)*
+
+**Definition:** Land with many hills and uneven elevation, as opposed to flat plains.
+
+→ *Địa hình đồi núi*
+
+**Eg:** Hilly terrain in the western part of the region has fertile soil suited to industrial crops.
+
+→ *Địa hình đồi núi ở phía tây của vùng có đất đai màu mỡ phù hợp với cây công nghiệp.*
+
+✱ **Coastal strip**   /ˈkəʊs.təl strɪp/   *(noun)*
+
+**Definition:** A narrow band of land running along a coastline.
+
+→ *Dải đất ven biển*
+
+**Eg:** The coastal strip of Bac Trung Bo is important for fishing villages and tourism.
+
+→ *Dải đất ven biển của Bắc Trung Bộ quan trọng đối với các làng chài và du lịch.*
+
+✱ **Red Book (species list)**   /red bʊk/   *(noun phrase)*
+
+**Definition:** An official list of plant and animal species that are rare or at risk of extinction.
+
+→ *Sách đỏ*
+
+**Eg:** Several animal species in Bac Trung Bo's forests are listed in Vietnam's Red Book.
+
+→ *Một số loài động vật trong rừng Bắc Trung Bộ nằm trong Sách đỏ Việt Nam.*
+
+✱ **Organic farming**   /ɔːˈɡæn.ɪk ˈfɑː.mɪŋ/   *(noun)*
+
+**Definition:** A method of growing crops or raising animals without synthetic chemicals, relying instead on natural processes.
+
+→ *Nông nghiệp hữu cơ*
+
+**Eg:** The region is paying more attention to organic farming models alongside high-tech agriculture.
+
+→ *Vùng đang quan tâm hơn đến các mô hình nông nghiệp hữu cơ bên cạnh nông nghiệp công nghệ cao.*
+
 ## **Bài 28 · South Central Coast and Central Highlands ★**
 
 *Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên*
